@@ -37,10 +37,6 @@ Penjelasan:
 Setelah konfigurasi diperbaiki (IP, interface diaktifkan, dan konfigurasi disimpan), hasil ping menunjukkan:
 
 Success rate is 80 percent (4/5)
-
-java
-Copy code
-
 Artinya koneksi sudah berhasil.  
 PC kini bisa berkomunikasi dengan router.  
 Kegagalan pada paket pertama biasanya disebabkan oleh proses ARP (pencarian alamat MAC).
