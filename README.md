@@ -4,7 +4,7 @@
 Penjelasan:  
 Pada tahap ini perangkat (PC, switch, dan router) sudah dihubungkan menggunakan kabel, tetapi koneksi antar-perangkat belum aktif.  
 Warna merah pada kabel menunjukkan interface masih down — artinya belum ada konfigurasi IP atau port belum diaktifkan (`no shutdown` belum dijalankan).  
-Biasanya ini terjadi karena router atau switch masih dalam kondisi default atau baru ditambahkan.
+Ini terjadi karena router atau switch masih dalam kondisi default atau baru ditambahkan.
 
 ---
 
@@ -22,7 +22,7 @@ R1(config-if)# no shutdown
 Penjelasan:  
 Hasil perintah `ping 192.168.1.3` menunjukkan gagal (0%).  
 Artinya perangkat belum bisa saling berkomunikasi.  
-Kemungkinan penyebab:
+Penyebab:
 - IP address belum dikonfigurasi dengan benar  
 - Interface router belum aktif  
 - Gateway pada PC belum diset  
@@ -39,4 +39,4 @@ Setelah konfigurasi diperbaiki (IP, interface diaktifkan, dan konfigurasi disimp
 Success rate is 80 percent (4/5)
 Artinya koneksi sudah berhasil.  
 PC kini bisa berkomunikasi dengan router.  
-Kegagalan pada paket pertama biasanya disebabkan oleh proses ARP (pencarian alamat MAC).
+Kegagalan pada paket pertama disebabkan oleh proses ARP (pencarian alamat MAC).
