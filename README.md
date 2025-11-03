@@ -14,6 +14,8 @@ Biasanya ini terjadi karena router atau switch masih dalam kondisi default atau 
 Penjelasan:  
 Kabel berubah menjadi hijau menandakan bahwa interface antar-perangkat sudah aktif dan tersambung dengan benar.  
 Hal ini terjadi setelah dilakukan konfigurasi seperti berikut:
+R1(config)# interface g0/0/1
+R1(config-if)# no shutdown
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/5b921cab-6f35-429d-9d2f-2d160a5b1f02" />
 
